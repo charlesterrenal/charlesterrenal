@@ -28,6 +28,9 @@ i work on homelab infrastructure, networking, and internal tools.
 - **[memory-hub](https://github.com/charlesterrenal/memory-hub)**  
   self-hosted obsidian vault that ai agents share as long-term memory, with daily capture and safe write rules. built with python and markdown.
 
+- **[obsidian-livesync-template](https://github.com/charlesterrenal/obsidian-livesync-template)**  
+  self-hosted server for syncing obsidian between devices, end-to-end encrypted with no open ports. built with couchdb, docker, and cloudflare tunnel.
+
 ---
 
 ## stack
