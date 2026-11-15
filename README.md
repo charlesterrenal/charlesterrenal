@@ -25,6 +25,9 @@ i work on homelab infrastructure, networking, and internal tools.
 - **[smarth2wo](https://smarth2wo.tech/)**  
   smart water dispenser with remote monitoring and maintenance alerts. built with esp32, fastapi, and react.
 
+- **[memory-hub](https://github.com/charlesterrenal/memory-hub)**  
+  self-hosted obsidian vault that ai agents share as long-term memory, with daily capture and safe write rules. built with python and markdown.
+
 ---
 
 ## stack
