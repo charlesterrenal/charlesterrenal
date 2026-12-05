@@ -1,49 +1,52 @@
 # hi, i'm charles.
 
-- tech intern at **stellarph**
-- cpe student at **pup sta. mesa** 
+- cpe student at **pup sta. mesa**
+- tech team at **stellarph**
 
-i work on homelab infrastructure, networking, and internal tools.
+i build networks, homelabs and tools, and help run the tech communities around them.
 
+- **networking:** cisco, fortinet, vlans, network simulation, and packet analysis
 - **systems:** proxmox home server running containers, remote access, and local services
-- **networking:** cisco switches, vlans, network simulation, and packet analysis
-- **automation & web:** scripts and pipelines with bash and n8n; web apps with python and react
+- **automation & web:** pipelines with n8n; web apps with python, react and next.js
 
 ---
 
 ## projects
 
-- **[charlesterrenal.com](https://charlesterrenal.com)**  
-  minimalist personal portfolio to showcase my projects and writing. built with react and tailwind.
+- **[hackathonsph](https://www.hackathons.ph)**  
+  an index of every hackathon in the philippines. i led the build at stellarph. built with next.js, supabase and vercel.
 
-- **[ahhs](https://github.com/charlesterrenal/ahhs)**  
-  proxmox home server hosting 20+ self-hosted services, private remote access, and automated backups.
-
-- **[orbit-dashboard](https://github.com/charlesterrenal/orbit-dashboard)**  
-  personal dashboard to monitor homelab hardware, containers, and service status. built with react and vite.
-
-- **[smarth2wo](https://smarth2wo.tech/)**  
-  smart water dispenser with remote monitoring and maintenance alerts. built with esp32, fastapi, and react.
+- **[smarth2wo](https://github.com/charlesterrenal/smarth2wo)**  
+  smart water dispenser for our pup thesis: pay by qr or coins, live monitoring, predictive maintenance. built with esp32, mqtt, fastapi and react.
 
 - **[memory-hub](https://github.com/charlesterrenal/memory-hub)**  
-  self-hosted obsidian vault that ai agents share as long-term memory, with daily capture and safe write rules. built with python and markdown.
+  one plain-markdown memory that all my ai tools share. built with obsidian and python.
+
+- **[orbit-dashboard](https://github.com/charlesterrenal/orbit-dashboard)**  
+  homelab dashboard: every service's status and the server's health on one page. built with react and vite.
+
+- **[ahhs](https://github.com/charlesterrenal/ahhs)**  
+  a humble home server: proxmox on an old dell laptop, split into containers for automation, media, monitoring and local ai.
+
+- **[charlesterrenal.com](https://charlesterrenal.com)**  
+  my portfolio, blog and events page. built with astro and tailwind, hosted on cloudflare.
 
 - **[obsidian-livesync-template](https://github.com/charlesterrenal/obsidian-livesync-template)**  
-  self-hosted server for syncing obsidian between devices, end-to-end encrypted with no open ports. built with couchdb, docker, and cloudflare tunnel.
+  self-hosted obsidian sync, end-to-end encrypted with no open ports. built with couchdb, docker and cloudflare tunnel.
 
 ---
 
 ## stack
 
-- **systems & hypervisors:** `proxmox` · `docker` · `linux` · `ansible`
-- **networking:** `cisco` · `tailscale` · `cloudflare` · `gns3` · `wireshark`
-- **tools:** `git` · `bash` · `n8n` · `postman` · `vite`
-- **development:** `python` · `fastapi` · `react` · `next.js` · `supabase` · `sql`
+- **networking:** `cisco` · `fortinet` · `gns3` · `wireshark` · `tailscale` · `cloudflare`
+- **systems:** `proxmox` · `docker` · `linux` · `ansible`
+- **development:** `python` · `fastapi` · `react` · `next.js` · `astro` · `supabase` · `sql`
+- **tools:** `git` · `bash` · `n8n` · `postman`
 
 ---
 
 ## links
 
-- personal website: [charlesterrenal.com](https://charlesterrenal.com)
+- website: [charlesterrenal.com](https://charlesterrenal.com)
 - linkedin: [linkedin.com/in/charlesterrenal](https://linkedin.com/in/charlesterrenal)
 - email: [contact@charlesterrenal.com](mailto:contact@charlesterrenal.com)
